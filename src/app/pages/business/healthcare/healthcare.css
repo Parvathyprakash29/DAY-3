@@ -1,0 +1,15 @@
+/* Healthcare Specific Styles */
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2)), url('https://nestdigital.com/wp-content/uploads/2023/06/Rectangle-20.jpg');
+}
+
+/* Custom color accent for healthcare */
+:host {
+    --primary-blue: #008080;
+    /* Teal for healthcare */
+}
+
+.top-heading {
+    background: linear-gradient(135deg, #008080, #005f5f);
+}

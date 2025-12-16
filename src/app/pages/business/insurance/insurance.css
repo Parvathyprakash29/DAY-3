@@ -1,0 +1,10 @@
+/* Insurance Specific Styles */
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://nestdigital.com/wp-content/uploads/2023/07/Rectangle-20-3.jpg');
+}
+
+.offer-head::after {
+    background-color: #e74c3c;
+    /* Red accent for urgency/protection */
+}

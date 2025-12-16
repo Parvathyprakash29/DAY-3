@@ -1,0 +1,16 @@
+/* Aerospace Specific Styles */
+
+/* Hero Image Customization */
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://nestdigital.com/wp-content/uploads/2023/07/Rectangle-20-1.jpg');
+    /* Note: Using the image from the business card as a placeholder/hero if available, or a generic aerospace one */
+    /* If the local image ./mage/f2.jpg exists, use that, but I will use a reliable high-quality URL for the hero for now to ensure it looks good immediately */
+}
+
+/* Local image fixes if paths are correct */
+.offer-img img {
+    /* Ensure local images fit the container perfectly */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

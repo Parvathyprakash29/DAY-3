@@ -1,0 +1,11 @@
+/* Locomotive Specific Styles */
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6)), url('https://nestdigital.com/wp-content/uploads/2023/07/Rectangle-20-2.jpg');
+}
+
+/* Locomotive feel */
+.intro {
+    font-family: 'Roboto', sans-serif;
+    letter-spacing: 0.5px;
+}

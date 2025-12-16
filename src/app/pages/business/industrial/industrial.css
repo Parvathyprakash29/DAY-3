@@ -1,0 +1,10 @@
+/* Industrial Specific Styles */
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://nestdigital.com/wp-content/uploads/2023/05/Rectangle-20.png');
+}
+
+.top-heading {
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    /* Steel industry look */
+}
